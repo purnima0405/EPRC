@@ -1,0 +1,59 @@
+# Depersonalization/Derealization/Dissociation
+
+- Background:
+	- [Depersonalization](https://en.wikipedia.org/wiki/Depersonalization) (DP) is a variety of symptoms and signs that are interpreted as the person somehow becoming less themselves, a disidentification with aspects of experience previously having been thought to be them.
+	- [Derealization](https://en.wikipedia.org/wiki/Derealization#:~:text=Derealization%20is%20an%20alteration%20in,in%20moments%20of%20severe%20stress.) (DR) is a variety of symptoms and signs interpreted as the aspects of the person and/or the world somehow becoming less real.
+	- [Dissociation](https://www.psychiatry.org/patients-families/dissociative-disorders/what-are-dissociative-disorders) is a variety of symptoms and signs interpreted as the person somehow having some unusual distance or detachment from aspects of themselves and other aspects of experience.
+	- While Depersonalization and Dissociation are for the purposes of classification often considered in the larger category of Dissociative Disorders, such as in [[The DSM-5TR]], each shares distinct, though sometimes overlapping features.
+	- Depersonalization, derealization, and dissociation may arise in various circumstances and various reasons:
+		- some pathological, such as related to trauma,
+		- others non-pathological, such as related to intentional meditative development or psychedelic use,
+		- and some when designations of pathology and value are ambiguous or may seem to contain both desired and undesired elements and reactions, such as the sense of a real, stable, coherent, controlling self experienced as dissolving as a result of an intentionally induced emergent practice, which may sometimes produce intense existential reactions.
+	- Dissociative mechanisms such as depersonalization and derealization are thought to generally be defensive and possibly protective, such as in trauma, even if aspects of their presentation may also reduce function, such as creating temporary cognitive or perceptual deficits, affective and personality changes, or occurring in non-traumatic situations later, as happens in [post-traumatic stress disorder](https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd/index.shtml) (PTSD).
+	- However, many emergent traditions and practices place high value on temporary states whose descriptions clearly resemble high degrees of depersonalization, derealization, and dissociation, and many even advocate for making these permanent aspects of conscious experience. Classic examples include:
+		- These lines from [The Diamond Sutta](https://www.goodreads.com/quotes/943752-this-is-how-to-contemplate-our-conditioned-existence-in-this) of the Mahayana Tradition:
+			- "This is how to contemplate our conditioned existence of this fleeting world:
+			- Like a tiny drop of dew, or a bubble floating in a stream;
+			- Like a flash of lightning in a summer cloud,
+			- Or a flickering lamp, an illusion, a phantom, or a dream.
+			- So is all conditioned existence to be seen."
+		- And [this example](https://www.britannica.com/topic/maya-Indian-philosophy) from Vedanta by way of the Encyclopedia Britanica.
+	- Even plenty of theories of consciousness posit something in the illusory nature of reality, neuroscientific data point to the lack of a demonstrable centralized seat of consciousness, physics and chemistry seem to point to the lack of a true Agent that stands outside of causality making decisions, etc. For a very readable summary of some of this material, see pop cultural examples such as:
+		- The book __Who Am I? And if So, How Many?__ by Richard David Precht.
+		- the introductory material in Sam Harris' book [Waking Up](https://www.goodreads.com/book/show/18774981-waking-up)
+		- and [this TED talk](https://www.youtube.com/watch?v=lyu7v7nWzfo) by Anil Seth.
+	- Research has shown that patients reporting the exact same experiences may react to them quite differently, some appreciating them while others finding them disconcerting and unwanted, for example [this paper](https://www.researchgate.net/publication/20965416_Depersonalization_and_meditation) by Richard Castillo.
+	- It has been hypothesized by some that similar mechanisms might be involved in both pathological and desired DPDR-like symptoms, and there is likely great scope for exploration of the predisposing and situational factors that contribute to DPDR-like symptoms going in positive or negative directions.
+	- __Global Epidemiology and Impact__
+		- The global impact of the symptoms that make up the dissociative disorders in general is surprisingly large, with [this paper](https://www.hindawi.com/journals/eri/2011/404538/) from 2011 estimating lifetime occurrence being 10% across many populations, though estimates of DPDR vary, see [this paper for an example](https://journals.lww.com/jonmd/Abstract/2009/07000/Prevalence,_Correlates,_and_Predictors_of.5.aspx).
+		- By [this paper](https://pubmed.ncbi.nlm.nih.gov/19597357/), clinically significant DPDR has a prevalence of 1-2% in the general population, similar to prevalences found for common mental disorders such as bipolar disorder and obsessive-compulsive disorder.
+		- However, as mentioned, this is a neglected area of study.
+		- The number of studies on DPDR as a disorder or on the symptoms per se is extraordinarily low, compared to other disorders, while DPDR-like experiences arising outside a clinical context such as meditation or psychedelics are even more understudied.
+		- This has only started to be addressed recently from a theoretical perspective (see [Ciaunica et al.](https://link.springer.com/content/pdf/10.1007/s11097-020-09677-z.pdf) and [Deane et al.](https://www.frontiersin.org/articles/10.3389/fpsyg.2020.539726/pdf)), while, to date, no empirical study has focused on understanding the similarities and differences between these experiences arising in these different contexts. 
+		- If the exploration of the intersection and differences between emergent phenomena and dissociative disorders, the impact could be large and global.
+- Problem: The functional overlap between emergent phenomena and mental health has not been well studied in general, nor has it been specifically adequately studied relating to Dissociation in general and DPDR specifically.
+- Understanding the similarities and differences between DPDR-like experiences arising in different contexts will be very useful for:
+	- Building a better understanding these experiences and the factors contributing to an attribution of a positive or a negative valence to them, which will contribute to [[The Predisposing Factors Project]].
+	- This can, in turn, help those suffering as a result of these experiences reappraise them, thus contributing to [[The Diagnosis Project]] and [[The Management Project]], as well as [[The Mental Health and Emergence Project]].
+	- This will contribute to the more theoretical discussions on the sense of self, a key concept in philosophy and in the scientific study of consciousness.
+- For this aim, several approaches need to be taken:
+	- theoretical reflections (philosophical and computational) to bring up hypotheses to later test,
+	- to interpret empirical data by linking them to theories of consciousness;
+	- qualitative description of “what’s out there”, namely, by documenting what experiences similar to DPDR people have had arising from different situations, including phenomenology and attributed valence, as well as feelings of control over these experiences, or their impact in their life;
+	- behavioral and neuroimaging studies, for studying the mechanisms of these experiences, thus contributing to [[The Underlying Physiology Project]] and [[The Neurophenomenology Project]].
+- Team:
+	- [[Erola Pons]]
+	- [[Dr. Mark D. Miller]]
+	- [[Dr. Anna Ciaunica]]
+- Cost Range: $1-5 million #CostKnown #Expensive
+- Funding: #NotYetFunded
+- Grant Status: #MayBeAmenableToAGrant
+- Pledge of Support: #PledgeOfSupportNeeded
+- Priority: #HighPiority as these are foundational studies to the clinical side of the EPRC.
+- IRB: #IRBPending has been submitted for the first part of this study series.
+- Stage: varies by the study.
+- Study Type: #StudySeries
+- References:
+	- [Losing Ourselves: Active Inference, Depersonalization, and Meditation](https://www.frontiersin.org/articles/10.3389/fpsyg.2020.539726/full)
+	- [Depersonalization and Meditation](https://www.researchgate.net/publication/20965416_Depersonalization_and_meditation)
+
